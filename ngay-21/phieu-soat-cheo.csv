@@ -1,0 +1,6 @@
+﻿id,input,intent,from,to,date,time,seats,seat_type,missing,ghi_chu
+A09,mai 6h 2 ve hn di sapa,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,,"Chuyến 6h đúng lịch Hà Nội đi Sa Pa. Không bắt buộc khách cung cấp loại giường."
+A11,"Cho 1 vé Hà Nội đi Đà Nẵng ngày mai, giờ nào cũng được",dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,1,,time,"Cần khách lựa chọn giữa 19:30 và 21:00 trước khi chuyển yêu cầu đặt vé."
+A12,"Mai 2 vé đi Sa Pa, chưa biết xuất phát từ đâu",dat_ve,,Sa Pa,2026-12-08,,2,,from;time,"Không mặc định khách xuất phát từ Hà Nội dù đây là tuyến nhà xe đang phục vụ."
+A15,Ngày kia 3 vé Sa Pa về Hà Nội lúc 20h30,dat_ve,Sa Pa,Hà Nội,2026-12-09,,3,,time,"Giờ 20h30 không thuộc lịch chạy chiều Sa Pa về Hà Nội nên để trống trường time."
+A24,"Mai Hà Nội đi Sa Pa 22h, ban đầu 1 vé nhưng đổi thành 2 vé giường dưới",dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,2,duoi,,"Ưu tiên thông tin được cập nhật sau cùng. Khách sửa số lượng trong cùng tin nhắn nên intent vẫn là dat_ve."

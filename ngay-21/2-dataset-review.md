@@ -15,4 +15,8 @@ A01–A06 theo ví dụ đề bài. A07–A24 mở rộng các lỗi theo lịch
 | A23–A24 | Hai giá trị trong cùng câu | Lấy lựa chọn khách sửa sau cùng |
 | A25–A26 | Nhầm chiều tuyến và ngày cuối tuần chưa chốt | A25 trống giờ. A26 giữ 06:00 và để trống ngày |
 
-**Kiểm chéo đã thực hiện trên phiên bản trước.** Bạn học của Thu tự giải 5 ca 09, 10, 13, 16, 18. Các nguyên tắc có liên quan được đối chiếu lại với A12–A13 (thiếu dữ kiện), A24 (khách sửa số vé), A01/A22 (mốc ngày) và A18 (việc ngoài phạm vi, quy tắc giữ dữ kiện đã đổi). Dấu vết gốc nằm trong commit `72b331e`. Các mã Axx là ca mới, chưa có xác nhận kiểm chéo trực tiếp của bạn học. Bảng trên là rà soát AI theo đề gốc.
+**Tự giải lại (theo xác nhận của Thu).** Thu tự giải 26 ca từ input, ghi tại [phieu-tu-giai.csv](phieu-tu-giai.csv). Đối chiếu 8 trường: khớp 208/208 ô, không sửa nhãn nào.
+
+**Soát chéo (theo xác nhận của Thu).** Một bạn học tự giải A09, A11, A12, A15, A24, ghi tại [phieu-soat-cheo.csv](phieu-soat-cheo.csv). Đối chiếu 8 trường: khớp 40/40 ô, không có điểm bất đồng.
+
+Bảng ở đầu file là rà soát của AI theo đề gốc. Lượt soát chéo trên phiên bản trước nằm trong commit `72b331e`.

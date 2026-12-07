@@ -6,7 +6,7 @@ Hai lần chạy dùng ChatGPT ở cùng chế độ High hiển thị trên gia
 
 - **V1 đạt 7/24 ca (29,2%)**, reply trung bình 1,08/2 và 0 lỗi nghiêm trọng.
 - **V2 đạt 24/24 ca (100%)**, reply trung bình 2,00/2 và 0 lỗi nghiêm trọng.
-- **Quyết định Iterate**. V2 qua ngưỡng kỹ thuật trên tập này. Cần xác nhận độ khớp Giám khảo với người đọc trên phiên bản Đồng Hành trước khi Ship.
+- **Quyết định Ship v2**. V2 qua ngưỡng, không có ca thụt lùi và Giám khảo khớp người chấm 8/8. Kết quả đo trên đúng tập đã dùng để sửa prompt.
 
 | Chặng | Bằng chứng |
 |---|---|
