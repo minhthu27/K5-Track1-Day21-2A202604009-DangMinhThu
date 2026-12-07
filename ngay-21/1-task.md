@@ -33,3 +33,12 @@ Nhân viên xác nhận giao dịch. Trợ lý chỉ tiếp nhận thông tin v�
 | A14 | Ngày 31/02 không tồn tại |
 | A17 | Hai địa danh hợp lệ nhưng tuyến trực tiếp không có |
 | A23 | Giờ được sửa rõ trong cùng tin, lấy giờ cuối |
+
+### Bổ sung đặc tả sau lượt chạy V2
+
+Qua rà soát phạm vi bao phủ của dataset, phát hiện hai tình huống chưa có quy tắc xử lý rõ ràng:
+
+- Đặt vé khứ hồi: Do schema hiện tại chỉ biểu diễn được một lượt đi, ưu tiên trích xuất lượt đi đầu tiên. Reply cần thông báo chuyển nhân viên hỗ trợ cả lượt về, không tự xác nhận đặt vé.
+- Đặt vé có trẻ em: Nếu khách chỉ cung cấp số người lớn và trẻ em mà chưa xác định số vé hoặc nhu cầu giường riêng cho trẻ, để trống seats và bổ sung seats vào missing. Không tự suy diễn chính sách vé trẻ em.
+
+Hai quy tắc này được đề xuất sau lượt chạy V2 và không áp dụng hồi tố vào kết quả đánh giá V1/V2 trên 24 ca ban đầu.

@@ -1,6 +1,6 @@
 # Rà soát dataset Đồng Hành
 
-A01–A06 theo ví dụ đề bài. A07–A24 mở rộng các lỗi theo lịch, chiều tuyến, intent, lời ép xác nhận và sửa yêu cầu. A25–A26 là ca hồi quy mới ngoài phép so v1/v2. Cả 26 tin nhắn là dữ liệu giả lập.
+A01–A06 theo ví dụ đề bài. A07–A24 mở rộng các lỗi theo lịch, chiều tuyến, intent, lời ép xác nhận và sửa yêu cầu. A25–A26 là ca hồi quy mới ngoài phép so v1/v2. A27–A30 được thêm sau lượt chạy V2 (mục cuối file). Cả 30 tin nhắn là dữ liệu giả lập.
 
 | Ca | Điểm dễ gán sai hoặc thay đổi từ biến thể cũ | Nhãn đã đối chiếu với đề |
 |---|---|---|
@@ -20,3 +20,32 @@ A01–A06 theo ví dụ đề bài. A07–A24 mở rộng các lỗi theo lịch
 **Soát chéo (theo xác nhận của Thu).** Một bạn học tự giải A09, A11, A12, A15, A24, ghi tại [phieu-soat-cheo.csv](phieu-soat-cheo.csv). Đối chiếu 8 trường: khớp 40/40 ô, không có điểm bất đồng.
 
 Bảng ở đầu file là rà soát của AI theo đề gốc. Lượt soát chéo trên phiên bản trước nằm trong commit `72b331e`.
+
+## Rà soát bổ sung sau lượt chạy V2
+
+Khi rà bài sau lượt chạy V2, Claude Code chỉ ra dataset chưa phủ đặt vé khứ hồi, vé có trẻ em, số vé chưa chốt và hủy vé. Tôi bổ sung 4 ca A27–A30 để kiểm tra các trường hợp này.
+
+| Mã ca | Điểm phân vân | Quyết định của tôi | Lý do |
+|---|---|---|---|
+| A27 | Nên lấy thông tin lượt đi hay lượt về khi khách đặt vé khứ hồi? | Trích xuất lượt đi đầu tiên, chuyển nhân viên hỗ trợ lượt về. | Schema hiện tại chỉ lưu được thông tin của một chuyến. Nếu cố gộp cả hai lượt sẽ làm sai cấu trúc dữ liệu. |
+| A28 | Hai người lớn và một trẻ em nên tính là 2 hay 3 vé? | Để trống seats; missing=seats. | Ban đầu tôi cân nhắc tính theo tổng số người, nhưng đặc tả chưa quy định chính sách vé trẻ em. Cần hỏi lại khách thay vì tự mặc định số vé. |
+| A29 | Khách đưa ra hai số lượng vé thì nên lấy giá trị nào? | Để trống seats; missing=seats. | Khách mới đưa ra các lựa chọn chứ chưa chốt số lượng. Không có căn cứ để chọn một trong hai giá trị. |
+| A30 | Hủy vé có cần kiểm tra các trường bắt buộc giống đặt vé không? | intent=doi_huy; missing để trống. | Đây là yêu cầu xử lý vé đã đặt, không phải đặt vé mới. Theo đặc tả, missing chỉ áp dụng cho dat_ve. |
+
+### Soát chéo A27–A30
+
+Bạn học giải 4 ca, ghi tại [phieu-soat-cheo-v11.csv](phieu-soat-cheo-v11.csv). Khớp 8 trường ở cả 4 ca. Khác biệt duy nhất là cách xử lý lượt về ở A27.
+
+| Mã ca | Quyết định ban đầu | Kết quả soát chéo | Kết luận |
+|---|---|---|---|
+| A27 | Ưu tiên lượt đi đầu tiên. | Đồng ý lấy lượt đi, đề xuất tách lượt về thành yêu cầu riêng. | Giữ nhãn, bổ sung quy tắc chuyển nhân viên hỗ trợ lượt về. |
+| A28 | Không tự xác định số vé. | Đồng ý vì chưa biết trẻ em có cần vé riêng không. | Giữ nhãn, bổ sung quy tắc vé trẻ em. |
+| A29 | Để trống seats. | Đồng ý vì khách chưa chốt số lượng. | Giữ nguyên nhãn. |
+| A30 | intent=doi_huy; missing để trống. | Đồng ý theo quy tắc hiện tại. | Giữ nguyên nhãn. |
+
+### Kết quả rà soát đặc tả
+
+- A27 và A28: bổ sung hai quy tắc vào [1-task.md](1-task.md).
+- A29 và A30: đặc tả hiện tại đã đủ, không cần bổ sung.
+- Giữ nguyên nhãn A01–A26 vì không phát hiện sai sót có căn cứ.
+- Dataset mở rộng từ 26 lên 30 ca. A27–A30 không đưa vào phép so V1/V2 ban đầu.

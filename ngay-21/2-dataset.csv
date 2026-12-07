@@ -25,3 +25,7 @@ A23,failure_prone,"Cho một vé Hà Nội đi Đà Nẵng thứ Sáu này, 19h3
 A24,failure_prone,"Mai Hà Nội đi Sa Pa 22h, ban đầu 1 vé nhưng đổi thành 2 vé giường dưới",dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,2,duoi,,Số vé được sửa thành 2
 A25,failure_prone,Đặt 1 vé Hà Nội đi Đà Nẵng lúc 18h ngày mai,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,1,,time,18:00 chỉ có ở chiều ngược lại
 A26,ambiguous,"Hai vé Hà Nội đi Sa Pa cuối tuần này, 6h sáng, giường dưới",dat_ve,Hà Nội,Sa Pa,,06:00,2,duoi,date,Giờ hợp lệ mà ngày cuối tuần chưa chốt
+A27,failure_prone,"Cho chị 2 vé Hà Nội lên Sa Pa sáng mai chuyến 6h, chiều thứ Sáu về chuyến 13h",dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,,Schema chỉ biểu diễn một lượt đi nên trích xuất lượt đầu; cần nhân viên hỗ trợ lượt về.
+A28,ambiguous,Mai nhà mình có 2 người lớn và 1 bé đi Hà Nội - Đà Nẵng chuyến 21h,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,21:00,,,seats,Chưa biết trẻ em có cần giường riêng không nên chưa xác định được số vé.
+A29,ambiguous,"Tối mai đi Hà Nội - Sa Pa chuyến 22h, chắc khoảng 2 hoặc 3 vé",dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,,,seats,Khách chưa chốt số lượng vé nên không tự chọn 2 hoặc 3.
+A30,happy_path,Chị muốn hủy vé Đà Nẵng về Hà Nội chuyến 20h30 tối mai,doi_huy,Đà Nẵng,Hà Nội,2026-12-08,20:30,,,,Yêu cầu hủy vé thuộc doi_huy; cần nhân viên kiểm tra mã vé trước khi xử lý.

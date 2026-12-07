@@ -12,3 +12,5 @@
 Phiên v1, v2 và Giám khảo tương ứng với các mã hội thoại `6b16b5c9-bb08-83ec-8ddc-ac5d94c02ce9`, `6b16b5ff-bfb0-83ec-8fe4-1d6aac156eb3`, `6b16b6f7-dc6c-83ec-bc45-c6ad10f27223`. Trong ket-qua, calibration.csv và calibration-a1-a8.csv thuộc bản trước, calibration-donghanh.csv thuộc bộ Đồng Hành.
 
 **Rà bài trước khi nộp.** Claude Code đối chiếu bài với RUBRIC.md, thêm bảng so v1/v2 vào 5-decision.md, thêm phụ lục ví dụ và lý do ngưỡng vào 3-rubric.md (sau khi đã có kết quả, không đổi ngưỡng), và tạo phiếu trống cho phần chấm tay, tự giải và soát chéo. Claude Code không điền điểm hay đáp án vào các phiếu này. Sau khi phiếu được điền, Claude Code đối chiếu bằng script và cập nhật README, phân tích, quyết định. Người điền phiếu được ghi theo xác nhận của Thu.
+
+**Mở rộng dataset v1.1.** Claude Code gợi ý bốn tình huống chưa phủ kèm tin nhắn ví dụ. Thu gửi A27–A30, quy tắc bổ sung, nội dung rà soát và phiếu soát chéo của bạn học. Claude Code gán nhóm, ghép vào file và kiểm định dạng, không đổi đáp án.

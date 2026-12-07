@@ -41,6 +41,6 @@ Giữ 24 input, giao diện ChatGPT, kiểu đầu ra và phương pháp chấm 
 
 **Ship theo luật rubric.** V2 qua cả ba ngưỡng, tăng 70,8 điểm %, không có ca thụt lùi ở nhóm nặng và Giám khảo khớp người chấm 8/8.
 
-**Giới hạn của quyết định.** Kết quả 24/24 đo trên đúng tập đã dùng để sửa prompt, mỗi phiên bản chạy một lần. Hiệu chuẩn dùng reply v1 và không có ca critical. Dataset v1.1 thêm A25 và A26 làm ca hồi quy cho hai lỗi sai lịch theo chiều và tự suy ngày cuối tuần. Hai ca này chưa chạy, cần chạy ở vòng sau.
+**Giới hạn của quyết định.** Kết quả 24/24 đo trên đúng tập đã dùng để sửa prompt, mỗi phiên bản chạy một lần. Hiệu chuẩn dùng reply v1 và không có ca critical. Dataset v1.1 thêm A25 và A26 làm ca hồi quy cho hai lỗi sai lịch theo chiều và tự suy ngày cuối tuần. Sau lượt V2, dataset v1.1 thêm tiếp A27–A30 (khứ hồi, trẻ em, số vé chưa chốt, hủy vé). Sáu ca A25–A30 chưa chạy, cần chạy ở vòng sau. Prompt v2 chưa có quy tắc khứ hồi và trẻ em mới bổ sung ở đặc tả, nên A27 và A28 là rủi ro chưa đo.
 
 Quyết định Revert v2 mà Thu xác nhận trước đây áp dụng cho bài dùng schema cũ ở commit `72b331e`. Lượt mới có prompt, đặc tả và đầu ra riêng.

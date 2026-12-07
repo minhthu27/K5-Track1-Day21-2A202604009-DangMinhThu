@@ -1,0 +1,5 @@
+﻿id,input,intent,from,to,date,time,seats,seat_type,missing,ghi_chu
+A27,"Cho chị 2 vé Hà Nội lên Sa Pa sáng mai chuyến 6h, chiều thứ Sáu về chuyến 13h",dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,,Tin nhắn có hai lượt di chuyển nhưng mỗi dòng chỉ lưu được một chuyến. Tạm ghi nhận chiều đi và đề xuất tách chiều về thành yêu cầu riêng.
+A28,Mai nhà mình có 2 người lớn và 1 bé đi Hà Nội - Đà Nẵng chuyến 21h,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,21:00,,,seats,Có tổng cộng 3 hành khách nhưng chưa rõ bé có cần mua vé riêng không. Cần hỏi lại số vé.
+A29,"Tối mai đi Hà Nội - Sa Pa chuyến 22h, chắc khoảng 2 hoặc 3 vé",dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,,,seats,Số lượng vé mới là dự kiến. Chưa đủ căn cứ để điền một giá trị cụ thể.
+A30,Chị muốn hủy vé Đà Nẵng về Hà Nội chuyến 20h30 tối mai,doi_huy,Đà Nẵng,Hà Nội,2026-12-08,20:30,,,,Khách yêu cầu hủy vé chứ không đặt mới. Không cần điền missing dù chưa biết số vé.

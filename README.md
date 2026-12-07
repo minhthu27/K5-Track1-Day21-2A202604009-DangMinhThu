@@ -11,10 +11,10 @@ Hai lần chạy dùng ChatGPT ở cùng chế độ High hiển thị trên gia
 | Chặng | Bằng chứng |
 |---|---|
 | 1. Định nghĩa | [Đặc tả](ngay-21/1-task.md) |
-| 2. Dữ liệu | [Dataset 26 ca](ngay-21/2-dataset.csv) · [Soát nhãn](ngay-21/2-dataset-review.md) |
+| 2. Dữ liệu | [Dataset 30 ca](ngay-21/2-dataset.csv) · [Soát nhãn](ngay-21/2-dataset-review.md) |
 | 3. Thước đo | [Rubric và ngưỡng](ngay-21/3-rubric.md) · [Prompt Giám khảo](ngay-21/prompts/judge.md) |
 | 4. Chạy và tìm lỗi | [Kết quả v1](ket-qua/v1.csv) · [Phân tích](ngay-21/4-analysis.md) |
 | 5. Cải thiện | [Kết quả v2](ket-qua/v2.csv) · [Quyết định](ngay-21/5-decision.md) |
 | 6. Nhật ký | [Vai trò AI và người học](ngay-21/AI_SUPPORT_LOG.md) |
 
-Chạy `python evaluate.py 1`, `python evaluate.py 2` để tái lập điểm từ CSV gốc và điểm Giám khảo. Dùng `python scripts/kiem_nop_bai.py` để kiểm bài trước khi đẩy. Hai ca A25–A26 dành cho vòng hồi quy kế tiếp. Rubric Đồng Hành được commit tại `81e0384` trước khi chạy v1 mới. Lịch sử Git giữ bài thử trước đó với schema riêng.
+Chạy `python evaluate.py 1`, `python evaluate.py 2` để tái lập điểm từ CSV gốc và điểm Giám khảo. Dùng `python scripts/kiem_nop_bai.py` để kiểm bài trước khi đẩy. Sáu ca A25–A30 dành cho vòng hồi quy kế tiếp. Rubric Đồng Hành được commit tại `81e0384` trước khi chạy v1 mới. Lịch sử Git giữ bài thử trước đó với schema riêng.
