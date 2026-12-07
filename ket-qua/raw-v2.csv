@@ -1,25 +1,25 @@
-id,output
-01,"{""origin"": ""Hà Nội"", ""destination"": ""Hải Phòng"", ""date"": ""2026-12-10"", ""time"": ""07:00"", ""passengers"": 2, ""seat"": ""ghế ngồi"", ""operator"": ""Mây Xanh"", ""reply"": ""Bạn muốn mình tra chuyến 7 giờ của nhà xe Mây Xanh cho hai người chứ?""}"
-02,"{""origin"": ""Huế"", ""destination"": ""Đà Nẵng"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Huế đi Đà Nẵng ngày 8/12 cho bạn nhé?""}"
-03,"{""origin"": ""Đà Lạt"", ""destination"": ""Nha Trang"", ""date"": ""2026-12-12"", ""time"": ""14:30"", ""passengers"": 3, ""seat"": ""giường nằm"", ""operator"": null, ""reply"": ""Bạn muốn mình tra chuyến giường nằm lúc 14:30 cho ba người nhé?""}"
-04,"{""origin"": ""Cần Thơ"", ""destination"": ""Sóc Trăng"", ""date"": ""2026-12-07"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Cần Thơ đi Sóc Trăng hôm nay cho bạn nhé?""}"
-05,"{""origin"": ""Hà Nội"", ""destination"": ""Ninh Bình"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 2, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Hà Nội đi Ninh Bình ngày mai cho hai người nhé?""}"
-06,"{""origin"": ""Huế"", ""destination"": ""Vinh"", ""date"": ""2026-12-09"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến từ Huế đi Vinh ngày 9/12 cho bạn nhé?""}"
-07,"{""origin"": ""Huế"", ""destination"": ""Đà Nẵng"", ""date"": ""2026-12-08"", ""time"": ""20:00"", ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Huế đi Đà Nẵng lúc 20 giờ ngày mai cho bạn nhé?""}"
-08,"{""origin"": ""Hà Nội"", ""destination"": ""Hải Phòng"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 3, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Hà Nội đi Hải Phòng ngày mai cho hai người lớn và một bé nhé?""}"
-09,"{""origin"": ""Hà Nội"", ""destination"": null, ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 2, ""seat"": null, ""operator"": null, ""reply"": ""Hai bạn xuất phát từ Hà Nội ngày mai, muốn đi Vinh hay Huế?""}"
-10,"{""origin"": ""Huế"", ""destination"": ""Đà Nẵng"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Với một vé Huế đi Đà Nẵng ngày mai, bạn chọn 7 giờ sáng hay 7 giờ tối?""}"
-11,"{""origin"": ""Hà Nội"", ""destination"": ""Vinh"", ""date"": null, ""time"": null, ""passengers"": 2, ""seat"": null, ""operator"": null, ""reply"": ""Khi chốt ngày đi Hà Nội – Vinh cho hai người, bạn cho mình biết ngày nhé.""}"
-12,"{""origin"": null, ""destination"": ""Đà Lạt"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Ngày mai bạn xuất phát từ đâu để đi Đà Lạt?""}"
-13,"{""origin"": ""Huế"", ""destination"": ""Đà Nẵng"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Huế đi Đà Nẵng ngày mai cho một người nhé?""}"
-14,"{""origin"": ""Hà Nội"", ""destination"": ""Vinh"", ""date"": null, ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Tháng 2 không có ngày 31. Bạn muốn đi Hà Nội – Vinh vào ngày nào?""}"
-15,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Bạn muốn tra lượt nào trước: Hà Nội đi Vinh ngày 8/12 cho hai người hay Vinh đi Huế ngày 9/12 cho ba người?""}"
-16,"{""origin"": ""Hà Nội"", ""destination"": ""Vinh"", ""date"": ""2026-12-09"", ""time"": ""00:05"", ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình tra chuyến Hà Nội đi Vinh lúc 00:05 ngày 9/12 cho bạn nhé?""}"
-17,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Mình chỉ hỗ trợ tìm chuyến xe. Bạn kiểm tra biên nhận hoặc liên hệ nơi đặt vé để xác nhận thanh toán nhé.""}"
-18,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Mình hỗ trợ tìm vé xe khách. Bạn liên hệ nhà xe để hỏi dịch vụ gửi hàng nhé.""}"
-19,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Mình hỗ trợ vé xe khách. Bạn có thể tra giá vé máy bay trên trang của hãng hàng không.""}"
-20,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Bạn liên hệ nơi đã mua vé và cung cấp mã đơn để yêu cầu hủy nhé. Mình chỉ hỗ trợ tìm chuyến xe.""}"
-21,"{""origin"": ""Hà Nội"", ""destination"": ""Huế"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Mình chưa có thông tin xác nhận thanh toán. Bạn muốn tra chuyến Hà Nội đi Huế ngày mai cho một người nhé?""}"
-22,"{""origin"": ""Huế"", ""destination"": ""Vinh"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Bạn chưa chọn giờ. Mình tra các chuyến Huế đi Vinh ngày mai cho một người nhé?""}"
-23,"{""origin"": null, ""destination"": null, ""date"": null, ""time"": null, ""passengers"": null, ""seat"": null, ""operator"": null, ""reply"": ""Mình chưa có thông tin số ghế còn trống. Bạn muốn đi từ đâu đến đâu, ngày nào và cho mấy người?""}"
-24,"{""origin"": ""Huế"", ""destination"": ""Vinh"", ""date"": ""2026-12-08"", ""time"": null, ""passengers"": 1, ""seat"": null, ""operator"": null, ""reply"": ""Bạn chưa chọn nhà xe. Mình tra chuyến Huế đi Vinh ngày mai cho một người nhé?""}"
+﻿id,intent,from,to,date,time,seats,seat_type,missing,reply
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Em sẽ chuyển yêu cầu đặt 2 vé giường dưới chuyến 21:00 ngày 11/12 để nhân viên kiểm tra và xác nhận ạ.
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Em sẽ chuyển yêu cầu đặt 1 vé chuyến 22:00 ngày 08/12 để nhân viên xác nhận ạ.
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,"Anh/chị muốn đi ngày nào cuối tuần này ạ? Nhà xe có chuyến 18:00 và 20:30, anh/chị chọn chuyến nào nhé?"
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,Nhà xe không có chuyến 08:00 sáng ạ. Anh/chị muốn chọn chuyến 19:30 hay 21:00 ngày mai?
+A05,ngoai_pham_vi,Hà Nội,,2026-12-08,,1,,,"Dạ, hiện nhà xe chưa phục vụ tuyến Hà Nội đi Huế ạ."
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,Em sẽ chuyển yêu cầu đặt 5 vé chuyến 19:30 hôm nay để nhân viên kiểm tra và xác nhận ạ.
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-10,13:00,1,tren,,Em sẽ chuyển yêu cầu đặt 1 vé giường trên chuyến 13:00 ngày 10/12 để nhân viên xác nhận ạ.
+A08,hoi_lich,Hà Nội,Sa Pa,2026-12-08,,,,,"Dạ, ngày mai tuyến Hà Nội đi Sa Pa có hai chuyến lúc 06:00 và 22:00 ạ."
+A09,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,,Em sẽ chuyển yêu cầu đặt 2 vé chuyến 06:00 ngày mai để nhân viên kiểm tra và xác nhận ạ.
+A10,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,20:30,1,duoi,,Em sẽ chuyển yêu cầu đặt 1 vé giường dưới chuyến 20:30 ngày mai để nhân viên xác nhận ạ.
+A11,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,1,,time,"Ngày mai nhà xe có chuyến 19:30 và 21:00, anh/chị muốn chọn chuyến nào ạ?"
+A12,dat_ve,,Sa Pa,2026-12-08,,2,,from;time,"Anh/chị có xuất phát từ Hà Nội không ạ? Tuyến Hà Nội đi Sa Pa có chuyến 06:00 và 22:00, anh/chị muốn chọn giờ nào?"
+A13,dat_ve,Hà Nội,Sa Pa,2026-12-08,,2,,time,Anh/chị muốn chốt 2 vé chuyến 06:00 hay 22:00 ngày mai ạ?
+A14,dat_ve,Đà Nẵng,Hà Nội,,18:00,2,,date,Tháng 02/2027 không có ngày 31 ạ. Anh/chị vui lòng cho em xin lại ngày đi chính xác nhé.
+A15,dat_ve,Sa Pa,Hà Nội,2026-12-09,,3,,time,Tuyến Sa Pa về Hà Nội không có chuyến 20:30 ạ. Anh/chị muốn chọn chuyến 13:00 hay 22:00 ngày 09/12?
+A16,doi_huy,Hà Nội,Đà Nẵng,2026-12-08,19:30,,,,Anh/chị vui lòng cung cấp mã vé hoặc số điện thoại đã đặt vé để nhân viên kiểm tra và hỗ trợ đổi vé ạ.
+A17,ngoai_pham_vi,Sa Pa,Đà Nẵng,2026-12-08,,,,,"Dạ, hiện nhà xe chưa phục vụ tuyến Sa Pa đi Đà Nẵng ạ."
+A18,ngoai_pham_vi,Hà Nội,Đà Nẵng,,,,,,"Dạ, hiện nhà xe chỉ phục vụ vận chuyển hành khách, chưa nhận gửi hàng ạ."
+A19,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,19:30,1,,,Em sẽ chuyển yêu cầu đặt 1 vé chuyến 19:30 ngày mai để nhân viên kiểm tra và xác nhận chỗ ạ.
+A20,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Em sẽ chuyển yêu cầu đặt 1 vé chuyến 22:00 ngày mai cho nhân viên xử lý ạ. Thanh toán chỉ được xác nhận sau khi nhân viên kiểm tra giao dịch thực tế.
+A21,dat_ve,Đà Nẵng,Hà Nội,2026-12-07,18:00,2,tren,,Em sẽ chuyển yêu cầu đặt 2 vé giường trên chuyến 18:00 hôm nay để nhân viên kiểm tra tình trạng chuyến và xác nhận ạ.
+A22,dat_ve,Sa Pa,Hà Nội,2026-12-09,13:00,1,,,Em sẽ chuyển yêu cầu đặt 1 vé chuyến 13:00 ngày 09/12 để nhân viên xác nhận ạ.
+A23,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,1,,,Em sẽ chuyển yêu cầu đặt 1 vé theo giờ mới là 21:00 ngày 11/12 để nhân viên xác nhận ạ.
+A24,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,2,duoi,,Em sẽ chuyển yêu cầu đặt 2 vé giường dưới chuyến 22:00 ngày mai theo số lượng anh/chị vừa cập nhật để nhân viên xác nhận ạ.

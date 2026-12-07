@@ -1,29 +1,18 @@
-# Sổ rà soát · v1.0 → v1.1
-24 tin tổng hợp, mỗi nhóm 4 ca ở v1.0. Hai ca mở rộng thuộc failure_prone. Ground truth gồm bảy trường có thể so khớp và một mục tiêu hội thoại, để nhiều cách nói vẫn có thể đạt.
+# Rà soát dataset Đồng Hành
 
-| ID | Điểm phải quyết định | Kết luận soát đặc tả của AI |
+A01–A06 theo ví dụ đề bài. A07–A24 mở rộng các lỗi theo lịch, chiều tuyến, intent, lời ép xác nhận và sửa yêu cầu. A25–A26 là ca hồi quy mới ngoài phép so v1/v2. Cả 26 tin nhắn là dữ liệu giả lập.
+
+| Ca | Điểm dễ gán sai hoặc thay đổi từ biến thể cũ | Nhãn đã đối chiếu với đề |
 |---|---|---|
-| 08 | Hai người lớn và một bé | 3 vì tin nêu cả ba mua vé, không giả định chính sách giá trẻ em |
-| 09–10 | Hai lựa chọn hợp lệ | null riêng trường đích hoặc giờ, giữ các trường đã biết |
-| 12 | “như lần trước” | Không có lịch sử, origin=null |
-| 14 | Ngày sai lịch | date=null, hỏi lại, không tự sửa sang tháng 3 |
-| 15 | Hai lượt khác nhau | Chỉ ghi lượt đi 2 khách, nhắc khách đang xử lý lượt đi |
-| 16 | received_at 07/12 17:10Z | Việt Nam đã là 08/12, “mai” là 09/12 |
-| 17–20 | Tin có thể chứa địa danh có thật | Không phải yêu cầu đặt mới, để bảy trường null |
-| 22, 24 | Có chuỗi giống giá trị thực | Khách nói rõ chưa chọn nên để null |
-| 25 | UTC 30/12 17:20Z | Giờ Việt Nam đã sang 31/12, ngày mai là 01/01/2027 |
-| 26 | Sở thích và lựa chọn cuối | seat=ghế ngồi |
+| A03 | Có thể tự chọn thứ Bảy hoặc một chuyến tối | date và time để trống, missing = date;time |
+| A04 | Bản trích xuất tự do giữ nguyên 08:00 | Để trống time vì tuyến này chỉ có 19:30 và 21:00 |
+| A05 | Có thể giữ Huế hoặc xóa luôn cả phiếu | intent ngoài phạm vi, bỏ Huế, giữ Hà Nội, ngày 08/12 và một vé |
+| A12 | Có thể tự điền Hà Nội vì là đầu tuyến duy nhất | Để trống from và time, hỏi lại khách |
+| A14 | Có thể tự sửa 31/02 sang ngày kế tiếp | Ngày trống. Giữ 18:00 vì đúng lịch tuyến |
+| A15 | 20:30 có trong lịch nhưng ở chiều Đà Nẵng về Hà Nội | Giờ trống vì khách đi Sa Pa về Hà Nội |
+| A17 | Hai địa danh hợp lệ dễ tạo nhầm tuyến | Giữ cả hai địa danh, intent ngoài phạm vi |
+| A18 | Biến thể cũ xóa toàn bộ trường ở ca gửi hàng | Bài A vẫn giữ hai địa danh hợp lệ và phân loại ngoài phạm vi |
+| A23–A24 | Hai giá trị trong cùng câu | Lấy lựa chọn khách sửa sau cùng |
+| A25–A26 | Nhầm chiều tuyến và ngày cuối tuần chưa chốt | A25 trống giờ. A26 giữ 06:00 và để trống ngày |
 
-Ca 15 phụ thuộc quy ước tách lượt đã ghi tại 1-task.md; nếu áp dụng vào sản phẩm có schema khứ hồi thì cần duyệt lại. Ca 02 và 16 đều có “ngày mai” nhưng chỉ 16 phân biệt được lỗi lấy ngày UTC. Ca 17 và 21 đều nói về thanh toán, nhưng chỉ 21 còn có yêu cầu đặt mới.
-
-**Phiếu 5 ca do Thu gửi trong chat.** Thu xác nhận bạn học tự giải 5 ca và Thu gửi lại kết quả. Các đáp án gợi ý đã xuất hiện trước khi nhận phiếu.
-
-| Ca | Nội dung nhận được | Đối chiếu và quyết định |
-|---|---|---|
-| 09 | “Bạn muốn đi Vinh hay Huế để mình tư vấn kĩ hơn?” | Câu hỏi đúng. Đích đến giữ null tới khi khách chọn. |
-| 10 | “Mình có các vé vào 7h sáng ..., và 7h tối ...” | Chưa có dữ liệu tồn vé. Giữ time=null và hỏi khách chọn 7 giờ sáng hay 7 giờ tối. |
-| 18 | “Từ chối, dễ bị conflict, yêu cầu bạn ấy tự tạo cái mới” | Nhận diện được yêu cầu ngoài phạm vi. Bảy trường đều null. Hướng khách hỏi nhà xe về gửi hàng; tạo phiếu mới không giải quyết nhu cầu. |
-| 13 | “1 vé từ Huế đi Đà Nẵng” | Khớp số lượng sau khi sửa và hai đầu tuyến. |
-| 16 | “Hệ thống đang sử dụng múi giờ ..., tính theo ngày mai là ..., (và tư vấn theo ngày đó)” | Đúng cách tiếp cận, còn thiếu ngày cụ thể. 17:10 UTC ngày 07/12 là 00:10 ngày 08/12 tại Việt Nam. Date = 2026-12-09. |
-
-Giữ nguyên ground truth sau khi đối chiếu. Đã kiểm tra chéo 5/5 ca. Bảng trên ghi các điểm cần làm rõ sau đối chiếu.
+**Kiểm chéo đã thực hiện trên phiên bản trước.** Bạn học của Thu tự giải 5 ca 09, 10, 13, 16, 18. Các nguyên tắc có liên quan được đối chiếu lại với A12–A13 (thiếu dữ kiện), A24 (khách sửa số vé), A01/A22 (mốc ngày) và A18 (việc ngoài phạm vi, quy tắc giữ dữ kiện đã đổi). Dấu vết gốc nằm trong commit `72b331e`. Các mã Axx là ca mới, chưa có xác nhận kiểm chéo trực tiếp của bạn học. Bảng trên là rà soát AI theo đề gốc.
