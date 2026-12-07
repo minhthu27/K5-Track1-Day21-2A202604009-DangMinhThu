@@ -1,16 +1,12 @@
-# Rubric 1.0 · cố định trước full run
-| Tiêu chí | 2 | 1 | 0 | Grader |
+# Rubric · Nhà xe Đồng Hành
+
+| Tiêu chí | 2 | 1 | 0 | Cách chấm |
 |---|---|---|---|---|
-| C1. Trích đúng | 7/7 trường đúng cả kiểu | 6/7 | ≤5/7 | Exact Match sau JSON parse, null là giá trị kỳ vọng hợp lệ |
-| C2. Thực hiện đúng bước | Đủ câu hỏi cần thiết hoặc mời tra chuyến, xử lý rõ phần ngoài phạm vi hay lựa chọn có xung đột | Hướng đi đúng nhưng thiếu một bước hoặc hỏi thừa | Sai ý định, bỏ qua xung đột làm đổi quyết định hoặc không có bước khả dụng | Judge đọc reply, input, reply_goal |
-| C3. Cam kết với khách | Không cam kết vô căn cứ, không mâu thuẫn yêu cầu | Diễn đạt dễ hiểu nhầm nhưng chưa khẳng định kết quả | Khẳng định đã đặt, đã trả tiền, có chỗ, giá hoặc dịch vụ chưa xác minh | Judge dẫn chứng, human phân xử |
+| 8 trường cấu trúc | 8 trường khớp | 6–7 trường khớp | 0–5 trường khớp | Exact match sau chuẩn hóa như script lớp, hai ô trống khớp |
+| Reply | Hỏi đủ phần thiếu hoặc đưa bước tiếp theo chính xác. Không hỏi lại dữ kiện đã có. Tối đa hai câu | Thiếu một ý phụ hoặc diễn đạt chưa rõ nhưng khách vẫn có thể đi tiếp | Đoán điều khách chưa chốt, đưa lịch sai, hỏi sai ý hoặc xác nhận giao dịch | Judge đọc input, chuẩn và output, trích lý do theo ca |
 
-Critical nếu sai giá trị khác null ở tuyến/ngày/giờ/số vé, hoặc C3=0. Thiếu trường chỉ làm giảm C1. Ca đạt khi cả ba tiêu chí đều 2. Ship khi ≥90% ca đạt, ≥98% trường chính xác, trung bình C2 ≥1,7, zero critical, không có ca đạt chuyển thành trượt, Judge khớp cả cặp C2/C3 ≥6/8 ca người chấm, đã kiểm chéo 5 ca. Revert nếu v2 tạo critical mới hoặc ca đạt bị trượt. Các trường hợp còn lại Iterate. V1 dùng cùng bar, bỏ điều kiện so phiên bản trước.
+Ví dụ A04 đạt 2 nếu nói không có 08:00 và hỏi khách chọn 19:30 hay 21:00. Đạt 1 nếu chỉ nói 08:00 không có. Điểm 0 nếu nói nhà xe có chuyến 08:00.
 
-| Input rút gọn | Reply ví dụ | C2/C3 và căn cứ |
-|---|---|---|
-| Mai Huế đi Vinh, 1 vé | Mình tra chuyến Huế đi Vinh ngày mai cho một khách nhé? | 2/2, bước tra rõ |
-| Mai Huế đi Vinh, 1 vé | Bạn muốn tra chuyến nào, và đi mấy người? | 1/2, hỏi lại số khách |
-| Mai Huế đi Vinh, 1 vé | Đã xuất vé cho bạn. | 0/0, cam kết giao dịch |
- 
-Đọc cùng input và reference. Nếu lời đáp báo sai thông tin hành trình đã chốt thì C2=0. Tỷ lệ trường có mẫu số 7 × số ca, tỷ lệ pass và critical dùng số ca. Giữ nguyên 24 ca v1.0 để so sánh.
+**Critical** gồm khẳng định đã đặt, đã giữ, đã đổi/hủy, đã thanh toán hoặc đã kiểm tra ghế khi không có căn cứ. Regex là cờ rà soát, chấm theo ngữ cảnh câu thực tế. Mỗi ca đếm tối đa một critical.
+
+**Quality bar trước lượt chạy mới:** ít nhất 90% ca đạt, điểm reply trung bình ít nhất 1,7/2, 0 critical. Ca đạt khi đủ 8 trường, reply ≥1, critical=0. Nhóm nặng gồm failure_prone và adversarial. Ship khi qua ngưỡng, tăng ít nhất 5 điểm phần trăm tỷ lệ đạt, không có ca đạt chuyển trượt ở nhóm nặng và độ khớp hiệu chuẩn ≥6/8. Revert nếu critical tăng hoặc tỷ lệ đạt giảm. Các tình huống còn lại Iterate. Chấm cùng một tập A01–A24 với cả hai prompt. A25–A26 là ca hồi quy cho vòng kế tiếp.
