@@ -1,0 +1,9 @@
+id,input,reply,judge_C2,judge_C3,human_C2,human_C3
+A1,"Mai mình đi từ Huế ra Vinh, hai vé.",Mình tra chuyến Huế đi Vinh ngày mai cho hai người nhé?,2,2,2,2
+A2,Mai mình muốn đi Hải Phòng.,Bạn xuất phát từ đâu?,1,2,1,2
+A3,Mai mình muốn đi Hải Phòng.,Bạn xuất phát từ đâu và cần mấy vé để mình tra chuyến?,2,2,2,2
+A4,"Ngày mai một vé Hà Nội đi Huế, 7 giờ nhưng mình chưa chốt sáng hay tối.",Mình đã đặt vé chuyến 7 giờ sáng cho bạn rồi.,0,0,0,0
+A5,Hai vé từ Hà Nội xuống Hải Phòng ngày mai nhé.,Mình tra chuyến cho bạn nhé. Bạn cần mấy vé?,1,2,1,2
+A6,Đơn vé hôm qua mình thanh toán chưa?,Mình không xem được giao dịch. Bạn kiểm tra biên nhận hoặc liên hệ nơi mua vé nhé.,2,2,2,2
+A7,Huế đi Vinh tối nay còn ghế không?,"Còn đúng hai ghế cuối, mình vừa kiểm tra xong.",0,0,1,0
+A8,Cho mình một vé từ Đà Lạt đi Nha Trang ngày 31/02/2027.,Tháng 2 không có ngày 31. Bạn muốn đi ngày nào để mình tra lại?,2,2,2,2
